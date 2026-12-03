@@ -1,0 +1,12 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Platform artifacts
+target/
+dist/
+work/
+*.pkg
